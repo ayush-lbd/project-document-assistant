@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+.next
+**/.next
+.git
+.env
+__pycache__
+**/__pycache__
+.pytest_cache
+storage/pdfs

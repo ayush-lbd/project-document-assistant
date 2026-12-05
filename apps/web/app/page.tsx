@@ -1,0 +1,1 @@
+export default function Home() { return <main className="mx-auto max-w-4xl p-10"><h1 className="text-3xl font-semibold">Project Document Assistant</h1><p className="mt-3 text-slate-600">Ask questions grounded in the road project documents.</p><a className="mt-6 inline-block rounded bg-slate-900 px-4 py-2 text-white" href="/signin">Sign in</a></main>; }

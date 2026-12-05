@@ -1,0 +1,13 @@
+{
+  "name": "project-document-assistant",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @assistant/web",
+    "build": "npm run build --workspace @assistant/web",
+    "test": "npm run test --workspace @assistant/web",
+    "seed": "tsx scripts/seed.ts",
+    "eval": "tsx scripts/eval.ts"
+  },
+  "devDependencies": { "tsx": "^4.19.2", "typescript": "^5.7.2" }
+}

@@ -1,0 +1,1 @@
+{"name":"@assistant/worker","version":"0.1.0","private":true,"scripts":{"start":"tsx src/index.ts","seed":"tsx src/seed.ts"},"dependencies":{"@assistant/core":"*","bcryptjs":"^2.4.3","bullmq":"^5.34.3","mongodb":"^6.12.0","ioredis":"^5.4.2"},"devDependencies":{"@types/bcryptjs":"^2.4.6","tsx":"^4.19.2","typescript":"^5.7.2"}}

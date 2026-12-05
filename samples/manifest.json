@@ -1,0 +1,359 @@
+{
+  "project": "North-South Highway fictional sample",
+  "generated": "2026-12-05",
+  "documents": [
+    {
+      "docId": "contract",
+      "title": "North-South Highway Contract Conditions",
+      "file": "contract.pdf",
+      "docType": "contract",
+      "issueDate": "2024-01-01",
+      "effectiveDate": "2024-01-01",
+      "package": "all",
+      "pageCount": 40,
+      "amends": null,
+      "contains": [
+        "4.12.3",
+        "13.3"
+      ]
+    },
+    {
+      "docId": "spec",
+      "title": "Technical Specification for Road Works",
+      "file": "spec.pdf",
+      "docType": "spec",
+      "issueDate": "2024-01-01",
+      "effectiveDate": "2024-01-01",
+      "package": "all",
+      "pageCount": 80,
+      "amends": null,
+      "contains": [
+        "4.12.3",
+        "13.3"
+      ]
+    },
+    {
+      "docId": "quality",
+      "title": "Project Quality Manual",
+      "file": "quality.pdf",
+      "docType": "quality_manual",
+      "issueDate": "2024-01-01",
+      "effectiveDate": "2024-01-01",
+      "package": "all",
+      "pageCount": 32,
+      "amends": null,
+      "contains": [
+        "quality-frequency-table"
+      ]
+    },
+    {
+      "docId": "circ-1",
+      "title": "Circular 01: Amendment to 4.12.3",
+      "file": "circ-1.pdf",
+      "docType": "circular",
+      "issueDate": "2024-06-01",
+      "effectiveDate": "2024-06-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "spec",
+        "clauseNo": "4.12.3",
+        "changeSummary": "Compaction requirement raised to 97 percent."
+      },
+      "contains": [
+        "4.12.3"
+      ]
+    },
+    {
+      "docId": "circ-2",
+      "title": "Circular 02: Amendment to 13.3",
+      "file": "circ-2.pdf",
+      "docType": "circular",
+      "issueDate": "2024-07-01",
+      "effectiveDate": "2024-07-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "spec",
+        "clauseNo": "13.3",
+        "changeSummary": "Minimum laying temperature increased to 140 degrees C."
+      },
+      "contains": [
+        "13.3"
+      ]
+    },
+    {
+      "docId": "circ-3",
+      "title": "Circular 03: Amendment to 4.12.3",
+      "file": "circ-3.pdf",
+      "docType": "circular",
+      "issueDate": "2024-08-01",
+      "effectiveDate": "2024-08-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "contract",
+        "clauseNo": "4.12.3",
+        "changeSummary": "Weekly records shall include geotagged test locations."
+      },
+      "contains": [
+        "4.12.3"
+      ]
+    },
+    {
+      "docId": "circ-4",
+      "title": "Circular 04: Amendment to 4.12.3",
+      "file": "circ-4.pdf",
+      "docType": "circular",
+      "issueDate": "2024-09-01",
+      "effectiveDate": "2024-09-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "spec",
+        "clauseNo": "4.12.3",
+        "changeSummary": "Compaction requirement updated to 98 percent; this chains the earlier amendment."
+      },
+      "contains": [
+        "4.12.3"
+      ]
+    },
+    {
+      "docId": "circ-5",
+      "title": "Circular 05: Amendment to 13.3",
+      "file": "circ-5.pdf",
+      "docType": "circular",
+      "issueDate": "2024-10-01",
+      "effectiveDate": "2024-10-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "contract",
+        "clauseNo": "13.3",
+        "changeSummary": "Traffic plans also require local authority concurrence."
+      },
+      "contains": [
+        "13.3"
+      ]
+    },
+    {
+      "docId": "circ-6",
+      "title": "Circular 06: Amendment to 7.2.1",
+      "file": "circ-6.pdf",
+      "docType": "circular",
+      "issueDate": "2024-11-01",
+      "effectiveDate": "2024-11-01",
+      "package": "all",
+      "pageCount": 8,
+      "amends": {
+        "docId": "spec",
+        "clauseNo": "7.2.1",
+        "changeSummary": "New aggregate test procedure applies to all lots."
+      },
+      "contains": [
+        "7.2.1"
+      ]
+    },
+    {
+      "docId": "minutes-1",
+      "title": "Site Meeting Minutes 01",
+      "file": "minutes-1.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-02-15",
+      "effectiveDate": "2024-02-15",
+      "package": "Package 1",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-2",
+      "title": "Site Meeting Minutes 02",
+      "file": "minutes-2.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-15",
+      "effectiveDate": "2024-03-15",
+      "package": "Package 2",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-3",
+      "title": "Site Meeting Minutes 03",
+      "file": "minutes-3.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-04-15",
+      "effectiveDate": "2024-04-15",
+      "package": "Package 1",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-4",
+      "title": "Site Meeting Minutes 04",
+      "file": "minutes-4.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-05-15",
+      "effectiveDate": "2024-05-15",
+      "package": "Package 2",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-5",
+      "title": "Site Meeting Minutes 05",
+      "file": "minutes-5.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-06-15",
+      "effectiveDate": "2024-06-15",
+      "package": "Package 1",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-6",
+      "title": "Site Meeting Minutes 06",
+      "file": "minutes-6.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-07-15",
+      "effectiveDate": "2024-07-15",
+      "package": "Package 2",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-7",
+      "title": "Site Meeting Minutes 07",
+      "file": "minutes-7.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-08-15",
+      "effectiveDate": "2024-08-15",
+      "package": "Package 1",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "minutes-8",
+      "title": "Site Meeting Minutes 08",
+      "file": "minutes-8.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-09-15",
+      "effectiveDate": "2024-09-15",
+      "package": "Package 2",
+      "pageCount": 8,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "scan-1",
+      "title": "Scanned Field Quality Note A",
+      "file": "scan-1.pdf",
+      "docType": "quality_manual",
+      "issueDate": "2024-05-20",
+      "effectiveDate": "2024-05-20",
+      "package": "all",
+      "pageCount": 1,
+      "amends": null,
+      "contains": [
+        "ocr-field-instruction"
+      ]
+    },
+    {
+      "docId": "scan-2",
+      "title": "Scanned Field Quality Note B",
+      "file": "scan-2.pdf",
+      "docType": "quality_manual",
+      "issueDate": "2024-06-20",
+      "effectiveDate": "2024-06-20",
+      "package": "all",
+      "pageCount": 1,
+      "amends": null,
+      "contains": [
+        "ocr-field-instruction"
+      ]
+    },
+    {
+      "docId": "register-1",
+      "title": "Construction Register 01",
+      "file": "register-1.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 48,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "register-2",
+      "title": "Construction Register 02",
+      "file": "register-2.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 48,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "register-3",
+      "title": "Construction Register 03",
+      "file": "register-3.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 48,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "register-4",
+      "title": "Construction Register 04",
+      "file": "register-4.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 48,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "register-5",
+      "title": "Construction Register 05",
+      "file": "register-5.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 47,
+      "amends": null,
+      "contains": []
+    },
+    {
+      "docId": "register-6",
+      "title": "Construction Register 06",
+      "file": "register-6.pdf",
+      "docType": "minutes",
+      "issueDate": "2024-03-01",
+      "effectiveDate": "2024-03-01",
+      "package": "all",
+      "pageCount": 95,
+      "amends": null,
+      "contains": []
+    }
+  ],
+  "notes": [
+    "Synthetic content for development and evaluation only.",
+    "Circular effectiveDate is the sample in-force date.",
+    "Two scan PDFs contain image-only pages."
+  ]
+}

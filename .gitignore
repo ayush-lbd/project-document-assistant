@@ -1,0 +1,10 @@
+.env
+.env.*.local
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+.venv/
+storage/pdfs/**
+!storage/pdfs/.gitkeep
+eval/results/*.json

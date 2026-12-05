@@ -1,0 +1,1 @@
+{"name":"@assistant/core","version":"0.1.0","private":true,"main":"src/index.ts","types":"src/index.ts","dependencies":{"@aws-sdk/client-s3":"^3.750.0","bullmq":"^5.34.3","ioredis":"^5.4.2","mongodb":"^6.12.0"}}
